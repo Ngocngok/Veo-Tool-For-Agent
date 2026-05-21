@@ -5,3 +5,8 @@ downloads/
 *.log
 .env
 .DS_Store
+# Test artifacts
+*.png
+*.jpg
+*.jpeg
+test-*
